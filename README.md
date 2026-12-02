@@ -53,6 +53,7 @@ My personal solutions for [Advent of Code 2026](https://adventofcode.com), writt
 
 ## Progress
 
-| Day | Puzzle                                  | Part 1 | Part 2 |
-| :-: | :-------------------------------------- | :----: | :----: |
+| Day | Puzzle                                       | Part 1 | Part 2 |
+| :-: | :------------------------------------------- | :----: | :----: |
 | 01  | [Day 1](https://adventofcode.com/2026/day/1) |   ⭐   |   ⭐   |
+| 02  | [Day 2](https://adventofcode.com/2026/day/2) |   ⭐   |   ⭐   |
