@@ -61,3 +61,5 @@ My personal solutions for [Advent of Code 2026](https://adventofcode.com), writt
 | 04  | [Day 4](https://adventofcode.com/2026/day/4) |   ⭐   |   ⭐   |
 | 05  | [Day 5](https://adventofcode.com/2026/day/5) |   ⭐   |   ⭐   |
 | 06  | [Day 6](https://adventofcode.com/2026/day/6) |   ⭐   |   ⭐   |
+| 07  | [Day 7](https://adventofcode.com/2026/day/7) |   -    |   -    |
+| 08  | [Day 8](https://adventofcode.com/2026/day/8) |   ⭐   |   ⭐   |
